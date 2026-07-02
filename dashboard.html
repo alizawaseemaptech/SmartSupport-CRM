@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SmartSupport CRM | Dashboard</title>
+
+<link rel="stylesheet" href="css/dashboard.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+
+<body>
+
+
+<div class="dashboard">
+
+
+<!-- Sidebar -->
+
+<aside class="sidebar">
+
+
+<div class="brand">
+
+<i class="fa-solid fa-headset"></i>
+
+<h2>
+SmartSupport
+</h2>
+
+</div>
+
+
+<ul class="menu">
+
+
+<li class="active">
+
+<a href="dashboard.html">
+
+<i class="fa-solid fa-chart-line"></i>
+
+<span>Dashboard</span>
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="./inbound.html">
+
+<i class="fa-solid fa-phone"></i>
+
+<span>Inbound Calls</span>
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="outbound.html">
+
+<i class="fa-solid fa-phone-volume"></i>
+
+<span>Outbound Calls</span>
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="customers.html">
+
+<i class="fa-solid fa-users"></i>
+
+<span>Customers</span>
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="call-history.html">
+
+<i class="fa-solid fa-clock-rotate-left"></i>
+
+<span>Call History</span>
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="recordings.html">
+
+<i class="fa-solid fa-microphone"></i>
+
+<span>Recordings</span>
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="qa-evaluation.html">
+
+<i class="fa-solid fa-star"></i>
+
+<span>QA Evaluation</span>
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="reports.html">
+
+<i class="fa-solid fa-chart-simple"></i>
+
+<span>Reports</span>
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="settings.html">
+
+<i class="fa-solid fa-gear"></i>
+
+<span>Settings</span>
+
+</a>
+
+</li>
+
+
+</ul>
+
+<div class="logout" id="logoutBtn">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</div>
+
+
+</aside>
+
+
+
+<!-- Main Content -->
+
+
+<main class="main">
+    <section class="call-workspace">
+
+<div class="incoming-call">
+
+<h2>
+<i class="fa-solid fa-phone-volume"></i>
+Incoming Call
+</h2>
+
+
+<div class="customer-info">
+
+<img src="img/john.png">
+
+
+<div>
+
+<h3 id="callerName">
+John Smith
+</h3>
+
+<p id="callerNumber">
++1 234 567 890
+</p>
+
+<p>
+Customer Support Request
+</p>
+
+</div>
+
+</div>
+
+
+<div class="call-buttons">
+
+<button id="acceptCall">
+
+<i class="fa-solid fa-phone"></i>
+Accept
+
+</button>
+
+
+<button id="rejectCall">
+
+<i class="fa-solid fa-phone-slash"></i>
+Reject
+
+</button>
+
+
+</div>
+
+
+<div class="active-call-box" id="activeCallBox">
+
+<h3>
+Call Connected
+</h3>
+
+
+<div class="timer">
+
+<span id="callTimer">
+00:00
+</span>
+
+</div>
+
+
+<button id="endCall">
+
+<i class="fa-solid fa-phone-slash"></i>
+
+End Call
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+<div class="customer-card">
+
+
+<h2>
+Customer Details
+</h2>
+
+
+<p>
+Name:
+<b id="customerName">
+John Smith
+</b>
+</p>
+
+
+<p>
+Previous Calls:
+<b>
+5
+</b>
+</p>
+
+
+<p>
+Last Issue:
+<b>
+Payment Problem
+</b>
+</p>
+
+
+</div>
+
+
+</section>
+
+
+<header class="topbar">
+
+
+<div>
+
+<h1>
+Dashboard
+</h1>
+
+<p>
+Welcome back, Sarah  Khan
+</p>
+
+</div>
+
+
+
+<div class="profile">
+
+
+<i class="fa-solid fa-bell"></i>
+
+
+<div class="user">
+
+
+<img src="img/sarah.png">
+
+
+<div>
+<h4 id="agentName">
+Sarah Ahmed
+</h4>
+
+<span>
+Customer Support Agent
+</span>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</header>
+
+<!-- Statistics Cards -->
+
+<section class="stats">
+
+
+<div class="card">
+
+<div class="icon blue">
+
+<i class="fa-solid fa-phone"></i>
+
+</div>
+
+<div>
+
+<h3>248</h3>
+
+<p>Total Calls</p>
+
+</div>
+
+</div>
+
+
+
+<div class="card">
+
+<div class="icon green">
+
+<i class="fa-solid fa-phone-volume"></i>
+
+</div>
+
+<div>
+
+<h3>186</h3>
+
+<p>Answered Calls</p>
+
+</div>
+
+</div>
+
+
+
+<div class="card">
+
+<div class="icon orange">
+
+<i class="fa-solid fa-clock"></i>
+
+</div>
+
+<div>
+
+<h3>04:32</h3>
+
+<p>Avg Call Time</p>
+
+</div>
+
+</div>
+
+
+
+<div class="card">
+
+<div class="icon purple">
+
+<i class="fa-solid fa-star"></i>
+
+</div>
+
+<div>
+
+<h3>94%</h3>
+
+<p>QA Score</p>
+
+</div>
+
+</div>
+
+
+</section>
+
+
+
+<!-- Main Dashboard Grid -->
+
+
+<section class="dashboard-grid">
+
+
+
+<!-- Active Call -->
+
+
+<div class="panel active-call">
+
+
+<div class="panel-title">
+
+<h2>
+Live Call
+</h2>
+
+<span class="status">
+
+Active
+
+</span>
+
+</div>
+
+
+
+<div class="customer">
+
+
+<img src="img/john.png">
+
+
+
+<div>
+
+<h3>
+John Smith
+</h3>
+
+<p>
++1 234 567 890
+</p>
+
+</div>
+
+
+</div>
+
+
+
+<div class="call-time">
+
+
+<i class="fa-solid fa-phone"></i>
+
+
+<span>
+03:24
+</span>
+
+
+</div>
+
+
+
+<div class="call-actions">
+
+
+<button class="mute">
+
+<i class="fa-solid fa-microphone-slash"></i>
+
+Mute
+
+</button>
+
+
+
+<button class="end">
+
+<i class="fa-solid fa-phone-slash"></i>
+
+End Call
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<!-- Performance -->
+
+
+<div class="panel performance">
+
+
+<div class="panel-title">
+
+<h2>
+Today's Performance
+</h2>
+
+
+</div>
+
+
+
+<div class="progress-box">
+
+
+<div class="progress-text">
+
+<span>
+Calls Target
+</span>
+
+<b>
+85%
+
+</b>
+
+</div>
+
+
+<div class="progress">
+
+<div class="progress-bar">
+
+</div>
+
+</div>
+
+
+</div>
+
+
+
+
+<div class="progress-box">
+
+
+<div class="progress-text">
+
+<span>
+Customer Rating
+</span>
+
+<b>
+92%
+
+</b>
+
+</div>
+
+
+<div class="progress">
+
+<div class="progress-bar second">
+
+</div>
+
+</div>
+
+
+</div>
+
+
+
+
+<div class="progress-box">
+
+
+<div class="progress-text">
+
+<span>
+Resolution Rate
+</span>
+
+<b>
+96%
+
+</b>
+
+</div>
+
+
+<div class="progress">
+
+<div class="progress-bar third">
+
+</div>
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+
+</section>
+
+<!-- Recent Calls Table -->
+
+<section class="panel recent-calls">
+
+
+<div class="panel-title">
+
+<h2>
+Recent Calls
+</h2>
+
+
+<a href="#">
+View All
+</a>
+
+
+</div>
+
+
+
+<table>
+
+
+<thead>
+
+<tr>
+
+<th>
+Customer
+</th>
+
+<th>
+Type
+</th>
+
+<th>
+Duration
+</th>
+
+<th>
+Status
+</th>
+
+<th>
+Date
+</th>
+
+</tr>
+
+</thead>
+
+
+
+<tbody>
+
+
+<tr>
+
+<td>
+
+<div class="table-user">
+
+<img src="img/john.png">
+
+<span>
+John Smith
+</span>
+
+</div>
+
+</td>
+
+
+<td>
+
+Inbound
+
+</td>
+
+
+<td>
+
+04:25
+
+</td>
+
+
+<td>
+
+<span class="completed">
+
+Completed
+
+</span>
+
+</td>
+
+
+<td>
+
+30 June 2026
+
+</td>
+
+
+</tr>
+
+
+
+
+<tr>
+
+<td>
+
+<div class="table-user">
+
+<img src="img/emmaa.png">
+
+<span>
+Emma Watson
+</span>
+
+</div>
+
+</td>
+
+
+<td>
+
+Outbound
+
+</td>
+
+
+<td>
+
+06:10
+
+</td>
+
+
+<td>
+
+<span class="missed">
+
+Missed
+
+</span>
+
+</td>
+
+
+<td>
+
+30 June 2026
+
+</td>
+
+
+</tr>
+
+
+
+
+<tr>
+
+<td>
+
+<div class="table-user">
+
+<img src="img/michal.png">
+
+<span>
+Michael Brown
+</span>
+
+</div>
+
+</td>
+
+
+<td>
+
+Inbound
+
+</td>
+
+
+<td>
+
+03:45
+
+</td>
+
+
+<td>
+
+<span class="completed">
+
+Completed
+
+</span>
+
+</td>
+
+
+<td>
+
+29 June 2026
+
+</td>
+
+
+</tr>
+
+
+</tbody>
+
+
+</table>
+
+
+</section>
+
+
+
+
+
+<!-- Bottom Section -->
+
+
+<section class="bottom-grid">
+
+
+
+<div class="panel">
+
+
+<div class="panel-title">
+
+<h2>
+Customer Satisfaction
+</h2>
+
+</div>
+
+
+
+<div class="satisfaction">
+
+
+<div>
+
+<h1>
+96%
+
+</h1>
+
+<p>
+Happy Customers
+
+</p>
+
+</div>
+
+
+<i class="fa-solid fa-face-smile"></i>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="panel">
+
+
+<div class="panel-title">
+
+<h2>
+Quick Actions
+</h2>
+
+
+</div>
+
+
+
+<div class="quick-actions">
+
+
+<button>
+
+<i class="fa-solid fa-phone"></i>
+
+New Call
+
+</button>
+
+
+<button>
+
+<i class="fa-solid fa-user-plus"></i>
+
+Add Customer
+
+</button>
+
+
+<button>
+
+<i class="fa-solid fa-file-lines"></i>
+
+Reports
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+</main>
+
+
+</main>
+
+</div>
+
+
+<script src="js/main.js" defer></script>
+
+<script src="js/dashboard.js" defer></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SmartSupport CRM | Recordings</title>
+
+<link rel="stylesheet" href="css/recordings.css">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+</head>
+
+
+<body>
+
+
+<div class="layout">
+
+<aside class="sidebar">
+
+
+<div class="logo">
+
+<i class="fa-solid fa-headset"></i>
+
+<h2>
+SmartSupport
+</h2>
+
+</div>
+
+
+
+<ul class="menu">
+
+
+<li>
+
+<a href="dashboard.html">
+
+<i class="fa-solid fa-chart-line"></i>
+
+<span>
+Dashboard
+</span>
+
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a href="inbound.html">
+
+<i class="fa-solid fa-phone"></i>
+
+<span>
+Inbound Calls
+</span>
+
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a href="outbound.html">
+
+<i class="fa-solid fa-phone-volume"></i>
+
+<span>
+Outbound Calls
+</span>
+
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a href="customers.html">
+
+<i class="fa-solid fa-users"></i>
+
+<span>
+Customers
+</span>
+
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a href="call-history.html">
+
+<i class="fa-solid fa-clock-rotate-left"></i>
+
+<span>
+Call History
+</span>
+
+</a>
+
+</li>
+
+
+
+
+<li class="active">
+
+<a href="recordings.html">
+
+<i class="fa-solid fa-microphone"></i>
+
+<span>
+Recordings
+</span>
+
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a href="qa-evaluation.html">
+
+<i class="fa-solid fa-star"></i>
+
+<span>
+QA Evaluation
+</span>
+
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a href="reports.html">
+
+<i class="fa-solid fa-chart-simple"></i>
+
+<span>
+Reports
+</span>
+
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a href="settings.html">
+
+<i class="fa-solid fa-gear"></i>
+
+<span>
+Settings
+</span>
+
+</a>
+
+</li>
+
+
+</ul>
+
+
+
+
+<div class="logout" id="logoutBtn">
+
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+<span>
+Logout
+</span>
+
+
+</div>
+
+
+</aside>
+
+
+
+
+
+<main class="main">
+
+
+<header class="topbar">
+
+
+<div>
+
+<h1>
+Call Recordings
+</h1>
+
+
+<p>
+Review and manage customer call recordings
+</p>
+
+
+</div>
+
+
+<button class="filter-btn">
+
+<i class="fa-solid fa-filter"></i>
+
+Filter
+
+</button>
+
+
+</header>
+
+
+
+
+
+<section class="stats">
+
+
+<div class="card">
+
+<i class="fa-solid fa-microphone"></i>
+
+<div>
+
+<h2 id="totalRecordings">
+0
+</h2>
+
+<p>
+Total Recordings
+</p>
+
+</div>
+
+</div>
+
+
+
+
+<div class="card">
+
+<i class="fa-solid fa-clock"></i>
+
+<div>
+
+<h2>
+Live
+</h2>
+
+<p>
+Stored Calls
+</p>
+
+</div>
+
+</div>
+
+
+
+
+<div class="card">
+
+<i class="fa-solid fa-star"></i>
+
+<div>
+
+<h2>
+95%
+</h2>
+
+<p>
+Quality Score
+</p>
+
+</div>
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<section class="recording-box">
+
+
+
+<div class="search">
+
+
+<div>
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+
+<input 
+id="searchRecording"
+type="text"
+placeholder="Search recordings...">
+
+
+</div>
+
+
+
+<select id="agentFilter">
+
+
+<option value="all">
+All Agents
+</option>
+
+
+<option>
+Sarah Ahmed
+</option>
+
+
+</select>
+
+
+
+</div>
+
+
+
+
+
+
+
+<table>
+
+
+<thead>
+
+<tr>
+
+
+<th>
+Customer
+</th>
+
+
+<th>
+Agent
+</th>
+
+
+<th>
+Duration
+</th>
+
+
+<th>
+Date
+</th>
+
+
+<th>
+Audio
+</th>
+
+
+<th>
+Action
+</th>
+
+
+</tr>
+
+
+</thead>
+
+
+
+<tbody id="recordingList">
+
+
+<tr>
+
+<td colspan="6" style="text-align:center">
+
+No recordings available
+
+</td>
+
+</tr>
+
+
+</tbody>
+
+
+
+</table>
+
+
+
+</section>
+
+
+
+
+
+
+</main>
+
+
+</div>
+
+
+
+
+<script src="js/recordings.js"></script>
+
+
+</body>
+
+</html>
